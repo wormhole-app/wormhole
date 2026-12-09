@@ -82,14 +82,14 @@ jobs:
       - name: Create unsigned DMG
         if: ${{ !inputs.release }}
         run: |
-          dart run dmg --no-sign
+          dart run dmg --no-sign --settings macos/packaging/dmg/dmgbuild_settings.py
       - name: Create signed DMG (with automatic notarization and stapling)
         if: ${{ inputs.release }}
         # The dmg package will automatically: sign the app, create DMG, sign DMG, notarize, and staple
         run: |
           # Keep keychain unlocked during signing
           security unlock-keychain -p temporary_ci_password build.keychain
-          dart run dmg --sign-certificate "Developer ID Application: Emma Sabatschus (Y647R6B9S3)"
+          dart run dmg --settings macos/packaging/dmg/dmgbuild_settings.py --sign-certificate "Developer ID Application: Emma Sabatschus (Y647R6B9S3)"
       - name: Cleanup keychain
         if: ${{ always() && inputs.release }}
         run: |
