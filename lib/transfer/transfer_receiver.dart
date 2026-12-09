@@ -9,7 +9,7 @@ import 'package:share_handler/share_handler.dart';
 import 'package:app_links/app_links.dart';
 
 import '../l10n/app_localizations.dart';
-import '../src/rust/api/wormhole.dart';
+import '../src/rust_api.dart';
 import '../navigation/navigation.dart';
 import '../pages/connecting_page.dart';
 import '../pages/toasts/error_toast.dart';

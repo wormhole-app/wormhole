@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
-import '../../src/rust/api/wormhole.dart';
+import '../../src/rust_api.dart';
 import '../../utils/file_formatter.dart';
 
 class TransferProgress extends StatelessWidget {

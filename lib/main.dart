@@ -8,7 +8,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:provider/provider.dart';
 
 import 'l10n/app_localizations.dart';
-import 'src/rust/api/wormhole.dart';
+import 'src/rust_api.dart';
 import 'src/rust/frb_generated.dart';
 import 'locale/locale_provider.dart';
 import 'navigation/navigation.dart';

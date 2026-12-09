@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
-import '../../src/rust/api/wormhole.dart';
+import '../../src/rust_api.dart';
 import '../../settings/settings.dart';
 import '../../widgets/fast_future_builder.dart';
 import '../../widgets/full_sized_text_input.dart';

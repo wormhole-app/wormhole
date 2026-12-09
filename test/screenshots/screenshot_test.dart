@@ -17,7 +17,7 @@ import 'package:wormhole/pages/settings/settings_page.dart';
 import 'package:wormhole/pages/transfer_widgets/transfer_code.dart';
 import 'package:wormhole/pages/transfer_widgets/transfer_finished.dart';
 import 'package:wormhole/pages/transfer_widgets/transfer_progress.dart';
-import 'package:wormhole/src/rust/api/wormhole.dart';
+import 'package:wormhole/src/rust_api.dart';
 import 'package:wormhole/src/rust/frb_generated.dart';
 import 'package:wormhole/theme/dark_theme.dart';
 import 'package:wormhole/theme/light_theme.dart';

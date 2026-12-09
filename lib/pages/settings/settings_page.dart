@@ -7,7 +7,7 @@ import 'package:toggle_switch/toggle_switch.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../locale/locale_provider.dart';
-import '../../src/rust/api/wormhole.dart';
+import '../../src/rust_api.dart';
 import '../../settings/settings.dart';
 import '../../theme/theme_provider.dart';
 import '../../utils/logger.dart';

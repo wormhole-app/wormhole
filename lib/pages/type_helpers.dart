@@ -1,4 +1,4 @@
-import '../src/rust/api/wormhole.dart';
+import '../src/rust_api.dart';
 
 extension GetValue<T> on TUpdate {
   T getValue() {

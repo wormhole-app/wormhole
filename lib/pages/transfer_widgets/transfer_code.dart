@@ -7,7 +7,7 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../l10n/app_localizations.dart';
-import '../../src/rust/api/wormhole.dart';
+import '../../src/rust_api.dart';
 import '../../settings/settings.dart';
 import '../../theme/theme_provider.dart';
 import '../../widgets/fast_future_builder.dart';

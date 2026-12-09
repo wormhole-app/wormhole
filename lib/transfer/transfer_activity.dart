@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:permission_handler/permission_handler.dart';
 
-import '../src/rust/api/wormhole.dart';
+import '../src/rust_api.dart';
 
 typedef NotificationPermissionRequester = Future<void> Function();
 

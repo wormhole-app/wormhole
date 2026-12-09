@@ -7,7 +7,7 @@ import 'package:flutter/services.dart';
 import 'package:media_scanner/media_scanner.dart';
 
 import '../l10n/app_localizations.dart';
-import '../src/rust/api/wormhole.dart';
+import '../src/rust_api.dart';
 import '../navigation/cancel_action_scope.dart';
 import '../navigation/disallow_pop_context.dart';
 import '../transfer/transfer_activity.dart';

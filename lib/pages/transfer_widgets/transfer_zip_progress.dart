@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
-import '../../src/rust/api/wormhole.dart';
+import '../../src/rust_api.dart';
 import '../type_helpers.dart';
 
 class TransferZipProgress extends StatelessWidget {
