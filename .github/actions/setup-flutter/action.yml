@@ -4,6 +4,14 @@ description: "Sets up Flutter, Cargo, and caches dependencies for CI"
 runs:
   using: "composite"
   steps:
+  - name: Install unzip (Windows)
+    if: runner.os == 'Windows'
+    shell: pwsh
+    run: |
+      if (-not (Get-Command unzip -ErrorAction SilentlyContinue)) {
+        choco install unzip -y --no-progress
+      }
+
   - name: Setup Flutter
     uses: subosito/flutter-action@v2
     with:
