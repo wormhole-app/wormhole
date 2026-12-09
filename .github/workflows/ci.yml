@@ -29,6 +29,20 @@ jobs:
           rustc --version
           cargo clippy --version          
 
+      - name: Check flutter_rust_bridge version parity
+        working-directory: .
+        run: |
+          set -euo pipefail
+          pub_ver=$(sed -n -E 's/^[[:space:]]*flutter_rust_bridge:[[:space:]]*[\^=~]*([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' pubspec.yaml)
+          cargo_ver=$(sed -n -E 's/^[[:space:]]*flutter_rust_bridge[[:space:]]*=[[:space:]]*"[\^=~]*([0-9]+\.[0-9]+\.[0-9]+)".*/\1/p' rust/Cargo.toml)
+          dart_ver=$(sed -n -E "s/.*codegenVersion => '([^']+)'.*/\1/p" lib/src/rust/frb_generated.dart)
+          rust_ver=$(sed -n -E 's/.*FLUTTER_RUST_BRIDGE_CODEGEN_VERSION: &str = "([^"]+)".*/\1/p' rust/src/frb_generated.rs)
+          echo "pubspec.yaml=$pub_ver Cargo.toml=$cargo_ver frb_generated.dart=$dart_ver frb_generated.rs=$rust_ver"
+          if [ -z "$pub_ver" ] || [ "$pub_ver" != "$cargo_ver" ] || [ "$pub_ver" != "$dart_ver" ] || [ "$pub_ver" != "$rust_ver" ]; then
+            echo "flutter_rust_bridge version mismatch: regenerate bindings with matching flutter_rust_bridge_codegen ('just codegen')." >&2
+            exit 1
+          fi
+
       - name: Lint
         run: |
           cargo fmt -- --check

@@ -19,6 +19,14 @@
       "matchManagers": ["pub"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Dart (pub) non-major updates"
+    },
+    {
+      "matchPackageNames": ["flutter_rust_bridge"],
+      "groupName": "flutter_rust_bridge",
+      "allowedVersions": "!=2.13.0",
+      "prBodyNotes": [
+        "Updating `flutter_rust_bridge` requires regenerating bindings with matching `flutter_rust_bridge_codegen` (`just codegen`)."
+      ]
     }
   ]
 }
