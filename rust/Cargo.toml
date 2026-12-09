@@ -8,7 +8,7 @@ crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
 anyhow = "1.0.104"
-flutter_rust_bridge = "=2.13.0"
+flutter_rust_bridge = "=2.12.0"
 magic-wormhole = {version = "0.8.1", features = ["transfer", "transit"]}
 # magic-wormhole's "tls" feature is a no-op for its smol-runtime websocket connect,
 # so enable it in async-tungstenite and rustls directly instead.
