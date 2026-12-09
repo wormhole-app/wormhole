@@ -126,9 +126,19 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
       - name: Decode signing key
-        run: echo "${{ secrets.ANDROID_SIGNING_KEY_BASE64 }}" | base64 -d > android/my-release-key.keystore
+        env:
+          ANDROID_SIGNING_KEY_BASE64: ${{ secrets.ANDROID_SIGNING_KEY_BASE64 }}
+        run: |
+          if [ -n "$ANDROID_SIGNING_KEY_BASE64" ]; then
+            printf '%s' "$ANDROID_SIGNING_KEY_BASE64" | base64 -d > android/my-release-key.keystore
+          fi
       - name: Decode key properties
-        run: echo "${{ secrets.ANDROID_KEY_PROPERTIES_BASE64 }}" | base64 -d > android/key.properties
+        env:
+          ANDROID_KEY_PROPERTIES_BASE64: ${{ secrets.ANDROID_KEY_PROPERTIES_BASE64 }}
+        run: |
+          if [ -n "$ANDROID_KEY_PROPERTIES_BASE64" ]; then
+            printf '%s' "$ANDROID_KEY_PROPERTIES_BASE64" | base64 -d > android/key.properties
+          fi
       - name: Deps
         run: |
           export RUST_VERSION=$(sed -n -E 's/channel = "(.*)"/\1/p' rust/rust-toolchain.toml)
