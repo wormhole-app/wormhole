@@ -84,5 +84,9 @@
     "settings_page_haptics_on": "På",
     "settings_page_haptics_off": "Av",
     "transfer_finished_send_another": "Skicka en till fil",
-    "transfer_finished_receive_another": "Ta emot en till fil"
+    "transfer_finished_receive_another": "Ta emot en till fil",
+    "transfer_cancel": "Avbryt",
+    "transfer_cancel_confirm": "Är du säker på att du vill avbryta?",
+    "transfer_cancel_confirm_yes": "Ja",
+    "transfer_cancel_confirm_no": "Nej"
 }
