@@ -7,7 +7,7 @@
 ### Changed
 - Capitalize the app name to "Wormhole" in the launcher and window titles on all platforms (#219). Thanks @piyushify for the contribution!
 - Use Flutter's native navigation instead of a custom implementation (#200).
-- Update translations for Chinese (Simplified), Dutch, Estonian, French, Russian, Spanish, Swedish, and Turkish. Thanks @Vistaus, @umitseyhan75, @[Outbreak2096](https://translate.codeberg.org/user/Outbreak2096/), @[jrtcdbrg](https://translate.codeberg.org/user/jrtcdbrg/), @[NiniKo](https://translate.codeberg.org/user/NiniKo/), @[code_gremlin](https://translate.codeberg.org/user/code_gremlin/), @[gallegonovato](https://translate.codeberg.org/user/gallegonovato/), and @[yeager](https://translate.codeberg.org/user/yeager/) for the translations!
+- Update translations for Chinese (Simplified), Dutch, Estonian, French, Russian, Spanish, Swedish, and Turkish. Thanks @Vistaus, @bittin, @umitseyhan75, @[Outbreak2096](https://translate.codeberg.org/user/Outbreak2096/), @[jrtcdbrg](https://translate.codeberg.org/user/jrtcdbrg/), @[NiniKo](https://translate.codeberg.org/user/NiniKo/), @[code_gremlin](https://translate.codeberg.org/user/code_gremlin/), @[gallegonovato](https://translate.codeberg.org/user/gallegonovato/), and @[yeager](https://translate.codeberg.org/user/yeager/) for the translations!
 - Update dependencies, including Rust 1.98.1, flutter_rust_bridge 2.13, Kotlin 2.4.20, the Android Gradle plugin, fastlane, and Rust crates and Dart packages.
 
 ### Fixed

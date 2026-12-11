@@ -1,6 +1,6 @@
 name: wormhole
 description: A magic-wormhole client
-version: 1.1.12+887
+version: 1.1.12+889
 publish_to: 'none'
 
 environment:
