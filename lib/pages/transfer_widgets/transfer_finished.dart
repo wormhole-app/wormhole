@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_close_app/flutter_close_app.dart';
-import 'package:open_filex/open_filex.dart';
+import 'package:open_app_file/open_app_file.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../l10n/app_localizations.dart';
@@ -35,7 +35,7 @@ class ReceiveFinished extends StatelessWidget {
           ),
           IconTextButton(
               onClick: () {
-                OpenFilex.open(file);
+                OpenAppFile.open(file);
               },
               text: AppLocalizations.of(context)!.transfer_finished_open,
               icon: Icons.file_open_outlined),

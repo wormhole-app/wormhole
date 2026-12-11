@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show PlatformException;
-import 'package:open_filex/open_filex.dart';
+import 'package:open_app_file/open_app_file.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../utils/logger.dart';
@@ -95,7 +95,7 @@ class _ReceiveSafFinalizeState extends State<ReceiveSafFinalize> {
           // still let the user open the file even though saving to their folder
           // failed.
           IconTextButton(
-            onClick: () => OpenFilex.open(widget.tempPath),
+            onClick: () => OpenAppFile.open(widget.tempPath),
             text: localizations.transfer_finished_open,
             icon: Icons.file_open_outlined,
           ),
