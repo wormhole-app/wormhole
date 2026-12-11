@@ -1,3 +1,21 @@
+## 1.1.12
+### Added
+- Share button for the transfer code, so the code can be sent through any app (#198). Thanks @jahyco for opening the issue!
+- Cancel a transfer from every page, both while waiting for the other side and during the transfer (#194). Thanks @Thyra for opening the issue!
+- Ask for confirmation before cancelling a transfer with the back gesture (#197). Thanks @jahyco for opening the issue!
+
+### Changed
+- Capitalize the app name to "Wormhole" in the launcher and window titles on all platforms (#219). Thanks @piyushify for the contribution!
+- Use Flutter's native navigation instead of a custom implementation (#200).
+- Update translations for Chinese (Simplified), Dutch, Estonian, French, Russian, Spanish, Swedish, and Turkish. Thanks @Vistaus, @umitseyhan75, @[Outbreak2096](https://translate.codeberg.org/user/Outbreak2096/), @[jrtcdbrg](https://translate.codeberg.org/user/jrtcdbrg/), @[NiniKo](https://translate.codeberg.org/user/NiniKo/), @[code_gremlin](https://translate.codeberg.org/user/code_gremlin/), @[gallegonovato](https://translate.codeberg.org/user/gallegonovato/), and @[yeager](https://translate.codeberg.org/user/yeager/) for the translations!
+- Update dependencies, including Rust 1.98.1, flutter_rust_bridge 2.13, Kotlin 2.4.20, the Android Gradle plugin, fastlane, and Rust crates and Dart packages.
+
+### Fixed
+- Fix the app freezing when tapping the QR scanner after a send code was generated (#196). Thanks @jahyco for opening the issue!
+- Fix the Linux, macOS (DMG), and Windows release builds.
+
+All changes not attributed to a specific person were made by @emmiebyte.
+
 ## 1.1.11
 ### Added
 - Send text directly from the send page. The text is transferred as a `message.txt` file so it stays compatible with other magic-wormhole clients (#171). Thanks @abitrolly for opening the issue!
