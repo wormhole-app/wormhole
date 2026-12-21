@@ -84,5 +84,9 @@
     "settings_page_haptics_on": "Sees",
     "settings_page_haptics_off": "Väljas",
     "transfer_finished_send_another": "Saada mõni muu fail",
-    "transfer_finished_receive_another": "Võta vastu mõni muu fail"
+    "transfer_finished_receive_another": "Võta vastu mõni muu fail",
+    "transfer_cancel": "Katkesta",
+    "transfer_cancel_confirm": "Kas sa oled kindel, et soovid katkestada?",
+    "transfer_cancel_confirm_yes": "Jah",
+    "transfer_cancel_confirm_no": "Ei"
 }
