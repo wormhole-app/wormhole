@@ -3,6 +3,7 @@ use crate::frb_generated::StreamSink;
 use crate::wormhole::handler::{gen_progress_handler, gen_transit_handler};
 use crate::wormhole::helpers::{gen_app_config, gen_relay_hints};
 use crate::wormhole::zip::create_zip_file;
+use log::error;
 use magic_wormhole::transfer::TransferError;
 use magic_wormhole::{MailboxConnection, Wormhole, transfer, transit};
 use std::collections::HashMap;
@@ -58,7 +59,8 @@ pub async fn send_file_impl(
 
     let relay_hints = match gen_relay_hints(&server_config) {
         Ok(v) => v,
-        Err(_) => {
+        Err(e) => {
+            error!("Invalid transit server URL: {e:?}");
             _ = actions.add(TUpdate::new(
                 Events::Error,
                 Value::Error(ErrorType::ConnectionError),
@@ -77,6 +79,7 @@ pub async fn send_file_impl(
         None => return,
         Some(Ok(v)) => v,
         Some(Err(e)) => {
+            error!("Failed to connect to rendezvous server: {e:?}");
             _ = actions.add(TUpdate::new(
                 Events::Error,
                 Value::ErrorValue(ErrorType::ConnectionError, e.to_string()),
@@ -94,6 +97,7 @@ pub async fn send_file_impl(
         None => return,
         Some(Ok(v)) => v,
         Some(Err(e)) => {
+            error!("Failed to connect to peer: {e:?}");
             _ = actions.add(TUpdate::new(
                 Events::Error,
                 Value::ErrorValue(ErrorType::ConnectionError, e.to_string()),

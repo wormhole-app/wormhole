@@ -12,7 +12,9 @@ flutter_rust_bridge = "=2.13.0"
 magic-wormhole = {version = "0.8.1", features = ["transfer", "transit"]}
 # magic-wormhole's "tls" feature is a no-op for its smol-runtime websocket connect,
 # so enable it in async-tungstenite and rustls directly instead.
-async-tungstenite = {version = "0.35.0", features = ["smol-runtime", "futures-rustls-webpki-roots"]}
+# This only works while both resolve to the same async-tungstenite version, so only bump it
+# together with magic-wormhole, otherwise wss:// rendezvous servers break (#186, #227).
+async-tungstenite = {version = "0.34.1", features = ["smol-runtime", "futures-rustls-webpki-roots"]}
 rustls = {version = "0.23.48", default-features = false, features = ["ring"]}
 serde = {version = "1.0.229", features = ["derive"]}
 futures = "0.3.34"

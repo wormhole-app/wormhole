@@ -16,6 +16,13 @@
       "groupName": "Rust (Cargo) non-major updates"
     },
     {
+      "description": "Must match the version magic-wormhole uses, otherwise wss:// breaks (#227)",
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["async-tungstenite"],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    },
+    {
       "matchManagers": ["pub"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Dart (pub) non-major updates"

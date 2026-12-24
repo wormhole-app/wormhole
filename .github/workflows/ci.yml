@@ -34,6 +34,10 @@ jobs:
           cargo fmt -- --check
           cargo clippy -- -D warnings          
 
+      # fails if more than one version is resolved, which breaks wss:// (#227)
+      - name: Check for a single async-tungstenite version
+        run: cargo tree --locked --target all -i async-tungstenite
+
       - name: Test
         run: |
           cargo check
