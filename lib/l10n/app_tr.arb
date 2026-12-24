@@ -84,5 +84,9 @@
     "settings_page_haptics_on": "Açık",
     "settings_page_haptics_off": "Kapalı",
     "transfer_finished_send_another": "Başka bir dosya daha gönder",
-    "transfer_finished_receive_another": "Başka bir dosya daha al"
+    "transfer_finished_receive_another": "Başka bir dosya daha al",
+    "transfer_cancel": "İptal",
+    "transfer_cancel_confirm": "İptal etmek istediğinize emin misiniz?",
+    "transfer_cancel_confirm_yes": "Evet",
+    "transfer_cancel_confirm_no": "Hayır"
 }
