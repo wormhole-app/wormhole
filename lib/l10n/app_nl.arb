@@ -84,5 +84,9 @@
     "settings_page_haptics_on": "Aan",
     "settings_page_haptics_off": "Uit",
     "transfer_finished_send_another": "Nog een bestand versturen",
-    "transfer_finished_receive_another": "Nog een bestand ontvangen"
+    "transfer_finished_receive_another": "Nog een bestand ontvangen",
+    "transfer_cancel": "Annuleren",
+    "transfer_cancel_confirm": "Weet je zeker dat je wilt annuleren?",
+    "transfer_cancel_confirm_yes": "Ja",
+    "transfer_cancel_confirm_no": "Nee"
 }
